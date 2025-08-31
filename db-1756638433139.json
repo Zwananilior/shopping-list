@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Apples (1kg)",
+      "price": 25.99
+    },
+    {
+      "id": 2,
+      "name": "Bread",
+      "price": 16.5
+    }
+  ]
+}
